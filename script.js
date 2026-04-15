@@ -177,6 +177,14 @@ function renderOverview() {
 }
 
 function renderTabs() {
+  document.querySelectorAll("[data-nav-category]").forEach((link) => {
+    link.classList.toggle("is-active", link.dataset.navCategory === state.activeCategory);
+  });
+
+  workOverview.querySelectorAll("[data-overview-category]").forEach((button) => {
+    button.classList.toggle("is-active", button.dataset.overviewCategory === state.activeCategory);
+  });
+
   categoryTabs.innerHTML = portfolioData.categories
     .map(
       (category) => `
