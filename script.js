@@ -131,7 +131,7 @@ function renderFeatured() {
       return `
         <article class="featured-card">
           <button class="featured-media" type="button" data-featured-project="${project.id}">
-            <img src="${asset}" alt="${project.title} 精选视觉" />
+            <img src="${asset}" alt="${project.title} 精选视觉" loading="lazy" decoding="async" />
             <span>${String(index + 1).padStart(2, "0")}</span>
           </button>
           <div class="featured-copy">
@@ -241,7 +241,7 @@ function renderProjects() {
         .map(
           (asset, index) => `
             <figure class="detail-asset">
-              <img src="${asset}" alt="${activeProject.title} 视觉 ${index + 1}" />
+              <img src="${asset}" alt="${activeProject.title} 视觉 ${index + 1}" loading="lazy" decoding="async" />
             </figure>
           `
         )
@@ -299,7 +299,7 @@ function renderPlanning() {
     .map(
       (project) => `
         <article class="planning-card">
-          ${project.assets[0] ? `<img src="${project.assets[0]}" alt="${project.title} 视觉" />` : ""}
+          ${project.assets[0] ? `<img src="${project.assets[0]}" alt="${project.title} 视觉" loading="lazy" decoding="async" />` : ""}
           <div class="planning-card-copy">
             <p class="mini-label">${project.brand}</p>
             <h3>${project.title}</h3>
