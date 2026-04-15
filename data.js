@@ -87,6 +87,12 @@ const portfolioData = {
     { id: "planning", label: "Planning", anchor: "planning" },
     { id: "other", label: "Other", anchor: "other" }
   ],
+  featuredProjectIds: [
+    "dicos-pineapple",
+    "ikea-goodnight",
+    "loreal-worth-it",
+    "coach-tabby"
+  ],
   projects: [
     {
       id: "dicos-pineapple",

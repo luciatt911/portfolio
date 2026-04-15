@@ -4,6 +4,7 @@ const projectDetail = document.getElementById("project-detail");
 const planningGrid = document.getElementById("planning-grid");
 const pitchList = document.getElementById("pitch-list");
 const workOverview = document.getElementById("work-overview");
+const featuredGrid = document.getElementById("featured-grid");
 
 const state = {
   activeCategory: "campaign",
@@ -82,6 +83,10 @@ function getProjectsByCategory(categoryId) {
   return portfolioData.projects.filter((project) => project.category === categoryId);
 }
 
+function getProjectById(projectId) {
+  return portfolioData.projects.find((project) => project.id === projectId);
+}
+
 function activateCategory(categoryId, shouldUpdateHash = true) {
   const projects = getProjectsByCategory(categoryId);
   if (!projects.length) {
@@ -96,6 +101,57 @@ function activateCategory(categoryId, shouldUpdateHash = true) {
   if (shouldUpdateHash) {
     setCategoryAnchor(categoryId);
   }
+}
+
+function activateProject(projectId, shouldScroll = true) {
+  const project = getProjectById(projectId);
+  if (!project) {
+    return;
+  }
+
+  state.activeCategory = project.category;
+  state.activeProjectId = project.id;
+  renderTabs();
+  renderProjects();
+  setCategoryAnchor(project.category);
+
+  if (shouldScroll) {
+    document.getElementById("campaign").scrollIntoView({ behavior: "smooth" });
+  }
+}
+
+function renderFeatured() {
+  const projects = portfolioData.featuredProjectIds
+    .map((projectId) => getProjectById(projectId))
+    .filter(Boolean);
+
+  featuredGrid.innerHTML = projects
+    .map((project, index) => {
+      const asset = project.assets[0] || "./assets/ppt-media/image168.png";
+      return `
+        <article class="featured-card">
+          <button class="featured-media" type="button" data-featured-project="${project.id}">
+            <img src="${asset}" alt="${project.title} 精选视觉" />
+            <span>${String(index + 1).padStart(2, "0")}</span>
+          </button>
+          <div class="featured-copy">
+            <p class="mini-label">${project.brand}</p>
+            <h3>${project.title}</h3>
+            <p>${project.summary}</p>
+            <button class="text-link" type="button" data-featured-project="${project.id}">
+              查看这个案例
+            </button>
+          </div>
+        </article>
+      `;
+    })
+    .join("");
+
+  featuredGrid.querySelectorAll("[data-featured-project]").forEach((button) => {
+    button.addEventListener("click", () => {
+      activateProject(button.dataset.featuredProject);
+    });
+  });
 }
 
 function renderOverview() {
@@ -298,6 +354,7 @@ function applyHashState() {
 }
 
 renderProfile();
+renderFeatured();
 renderOverview();
 renderTabs();
 renderProjects();
