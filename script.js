@@ -3,6 +3,7 @@ const projectList = document.getElementById("project-list");
 const projectDetail = document.getElementById("project-detail");
 const planningGrid = document.getElementById("planning-grid");
 const pitchList = document.getElementById("pitch-list");
+const workOverview = document.getElementById("work-overview");
 
 const state = {
   activeCategory: "campaign",
@@ -81,6 +82,44 @@ function getProjectsByCategory(categoryId) {
   return portfolioData.projects.filter((project) => project.category === categoryId);
 }
 
+function activateCategory(categoryId, shouldUpdateHash = true) {
+  const projects = getProjectsByCategory(categoryId);
+  if (!projects.length) {
+    return;
+  }
+
+  state.activeCategory = categoryId;
+  state.activeProjectId = projects[0].id;
+  renderTabs();
+  renderProjects();
+
+  if (shouldUpdateHash) {
+    setCategoryAnchor(categoryId);
+  }
+}
+
+function renderOverview() {
+  workOverview.innerHTML = portfolioData.categories
+    .map((category) => {
+      const projects = getProjectsByCategory(category.id);
+      return `
+        <button class="overview-card" type="button" data-overview-category="${category.id}">
+          <span>${String(projects.length).padStart(2, "0")}</span>
+          <strong>${category.label}</strong>
+          <small>${projects.map((project) => project.brand).slice(0, 3).join(" / ")}</small>
+        </button>
+      `;
+    })
+    .join("");
+
+  workOverview.querySelectorAll("[data-overview-category]").forEach((button) => {
+    button.addEventListener("click", () => {
+      activateCategory(button.dataset.overviewCategory);
+      document.getElementById("campaign").scrollIntoView({ behavior: "smooth" });
+    });
+  });
+}
+
 function renderTabs() {
   categoryTabs.innerHTML = portfolioData.categories
     .map(
@@ -100,12 +139,7 @@ function renderTabs() {
 
   categoryTabs.querySelectorAll("[data-category]").forEach((button) => {
     button.addEventListener("click", () => {
-      state.activeCategory = button.dataset.category;
-      const projects = getProjectsByCategory(state.activeCategory);
-      state.activeProjectId = projects[0]?.id || "";
-      renderTabs();
-      renderProjects();
-      setCategoryAnchor(state.activeCategory);
+      activateCategory(button.dataset.category);
     });
   });
 }
@@ -244,8 +278,30 @@ function renderOther() {
     .join("");
 }
 
+function setupNavigation() {
+  document.querySelectorAll("[data-nav-category]").forEach((link) => {
+    link.addEventListener("click", (event) => {
+      event.preventDefault();
+      activateCategory(link.dataset.navCategory);
+      document.getElementById("campaign").scrollIntoView({ behavior: "smooth" });
+    });
+  });
+}
+
+function applyHashState() {
+  const hash = window.location.hash.replace("#", "");
+  const matchedCategory = portfolioData.categories.find((category) => category.anchor === hash);
+
+  if (matchedCategory) {
+    activateCategory(matchedCategory.id, false);
+  }
+}
+
 renderProfile();
+renderOverview();
 renderTabs();
 renderProjects();
 renderPlanning();
 renderOther();
+setupNavigation();
+applyHashState();

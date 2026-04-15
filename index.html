@@ -19,10 +19,10 @@
         </a>
         <nav class="site-nav" aria-label="主导航">
           <a href="#about">About</a>
-          <a href="#campaign">Campaign</a>
-          <a href="#video">Video</a>
-          <a href="#planning">Planning</a>
-          <a href="#other">Other</a>
+          <a href="#campaign" data-nav-category="campaign">Campaign</a>
+          <a href="#video" data-nav-category="video">Video</a>
+          <a href="#planning" data-nav-category="planning">Planning</a>
+          <a href="#other" data-nav-category="other">Other</a>
           <a href="#contact">Contact</a>
         </nav>
       </header>
@@ -88,10 +88,13 @@
         </section>
 
         <section class="section works" id="campaign">
+          <div class="anchor-target" id="video" aria-hidden="true"></div>
           <div class="section-heading">
             <p class="eyebrow">Works / Selected Projects</p>
             <h2>网站按 PPT 原始信息逻辑重组，但阅读体验更像一个真正在线作品集。</h2>
           </div>
+
+          <div class="work-overview" id="work-overview" aria-label="作品分类概览"></div>
 
           <div class="category-tabs" id="category-tabs" role="tablist" aria-label="案例分类"></div>
 
