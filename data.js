@@ -54,9 +54,9 @@ const portfolioData = {
   ],
   featuredProjectIds: [
     "dicos-pineapple",
-    "ikea-goodnight",
-    "loreal-worth-it",
-    "coach-tabby"
+    "ikea-good-life",
+    "dicos-video",
+    "ikea-xhs"
   ],
   projects: [
     {
@@ -180,6 +180,25 @@ const portfolioData = {
       assets: ["./assets/ppt-media/image29.png", "./assets/ppt-media/image30.png", "./assets/ppt-media/image31.jpeg", "./assets/ppt-media/image32.jpeg"]
     },
     {
+      id: "coach-codie",
+      category: "campaign",
+      brand: "COACH",
+      title: "Virtual Character IP CODIE",
+      headline: "# 无限C引力",
+      copy: [
+        "我，没有界限",
+        "打破边际，玩点新花样",
+        "不一样的尝试，不一样的型格",
+        "亦，没有上限",
+        "突破极点，玩出新高度",
+        "不一样的境界，不一样的吸引力",
+        "Hi，我是Codie",
+        "我有"
+      ],
+      notes: ["提供IP完整概念", "以及创意呈现形式"],
+      assets: ["./assets/ppt-media/image33.png", "./assets/ppt-media/image34.png", "./assets/ppt-media/image35.png"]
+    },
+    {
       id: "dicos-video",
       category: "video",
       brand: "德克士",
@@ -290,6 +309,16 @@ const portfolioData = {
       assets: ["./assets/ppt-media/image96.png", "./assets/ppt-media/image97.png", "./assets/ppt-media/image98.png", "./assets/ppt-media/image99.png", "./assets/ppt-media/image100.png", "./assets/ppt-media/image101.png", "./assets/ppt-media/image102.png"]
     },
     {
+      id: "louis-vuitton",
+      category: "retainer",
+      brand: "LOUIS VUITTON",
+      title: "Retainer Content",
+      headline: "",
+      copy: [],
+      notes: [],
+      assets: ["./assets/ppt-media/image104.png", "./assets/ppt-media/image105.png", "./assets/ppt-media/image106.png"]
+    },
+    {
       id: "maxco-upgrade",
       category: "retainer",
       brand: "MAX&Co.",
@@ -337,7 +366,7 @@ const portfolioData = {
       headline: "",
       copy: [],
       notes: [],
-      assets: []
+      assets: ["./assets/ppt-media/image150.png", "./assets/ppt-media/image151.png", "./assets/ppt-media/image152.png", "./assets/ppt-media/image153.png", "./assets/ppt-media/image154.png", "./assets/ppt-media/image155.png"]
     },
     {
       id: "pitch-health",
@@ -347,7 +376,7 @@ const portfolioData = {
       headline: "",
       copy: [],
       notes: [],
-      assets: []
+      assets: ["./assets/ppt-media/image156.png", "./assets/ppt-media/image157.png", "./assets/ppt-media/image158.png", "./assets/ppt-media/image159.png", "./assets/ppt-media/image160.png", "./assets/ppt-media/image161.png"]
     },
     {
       id: "pitch-fashion",
@@ -357,7 +386,7 @@ const portfolioData = {
       headline: "",
       copy: [],
       notes: [],
-      assets: []
+      assets: ["./assets/ppt-media/image162.png", "./assets/ppt-media/image163.png", "./assets/ppt-media/image164.png", "./assets/ppt-media/image165.png", "./assets/ppt-media/image166.png", "./assets/ppt-media/image167.png"]
     },
     {
       id: "spinn-brandbook",

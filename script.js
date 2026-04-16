@@ -46,6 +46,11 @@ function activateProject(projectId, shouldScroll = true) {
 }
 
 function renderProfile() {
+  const heroSummary = document.getElementById("hero-summary");
+  if (heroSummary) {
+    heroSummary.textContent = portfolioData.profile.summary;
+  }
+
   document.getElementById("profile-bio").textContent = portfolioData.profile.bio;
 
   const profileMeta = document.getElementById("profile-meta");
@@ -182,7 +187,7 @@ function renderProjects() {
   state.activeProjectId = activeProject.id;
 
   const imageMarkup = activeProject.assets.length
-    ? activeProject.assets
+    ? (activeProject.category === "video" ? activeProject.assets.slice(0, 1) : activeProject.assets)
         .map(
           (asset, index) => `
             <figure class="detail-asset">
@@ -193,10 +198,14 @@ function renderProjects() {
         .join("")
     : "";
 
-  const copyMarkup = activeProject.copy.length
+  const detailLines = activeProject.headline
+    ? [...activeProject.copy, activeProject.headline]
+    : activeProject.copy;
+
+  const copyMarkup = detailLines.length
     ? `
       <div class="detail-copy">
-        ${activeProject.copy.map((line) => `<p>${line}</p>`).join("")}
+        ${detailLines.map((line) => `<p>${line}</p>`).join("")}
       </div>
     `
     : "";
@@ -213,7 +222,6 @@ function renderProjects() {
     <div class="detail-header">
       <p class="eyebrow">${activeProject.brand}</p>
       <h3>${activeProject.title}</h3>
-      ${activeProject.headline ? `<p class="detail-kicker">${activeProject.headline}</p>` : ""}
     </div>
     ${imageMarkup ? `<div class="detail-assets">${imageMarkup}</div>` : ""}
     ${copyMarkup}
