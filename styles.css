@@ -557,7 +557,8 @@ button:focus-visible {
 .featured-media img {
   width: 100%;
   aspect-ratio: 4 / 3;
-  object-fit: cover;
+  object-fit: contain;
+  background: #f7f1eb;
   transition: transform 420ms ease;
 }
 
@@ -825,8 +826,8 @@ button:focus-visible {
 
 .detail-assets {
   display: grid;
-  grid-template-columns: repeat(2, minmax(0, 1fr));
-  gap: 14px;
+  grid-template-columns: 1fr;
+  gap: 16px;
   margin: 24px 0 26px;
 }
 
@@ -842,20 +843,8 @@ button:focus-visible {
 .planning-card img,
 .brandbook-panel img {
   width: 100%;
-  height: 100%;
-  object-fit: cover;
-}
-
-.detail-grid {
-  display: grid;
-  grid-template-columns: repeat(2, minmax(0, 1fr));
-  gap: 18px;
-  margin-bottom: 22px;
-}
-
-.project-detail h4 {
-  margin: 0 0 10px;
-  font-size: 1rem;
+  height: auto;
+  object-fit: contain;
 }
 
 .project-detail p {
@@ -864,12 +853,16 @@ button:focus-visible {
   line-height: 1.75;
 }
 
-.detail-placeholder {
-  padding: 28px;
-  border-radius: 20px;
-  border: 1px dashed rgba(18, 18, 18, 0.14);
-  color: var(--muted);
-  line-height: 1.7;
+.detail-copy,
+.detail-notes {
+  display: grid;
+  gap: 10px;
+}
+
+.detail-notes {
+  margin-top: 18px;
+  padding-top: 18px;
+  border-top: 1px solid var(--line);
 }
 
 .planning-grid,
@@ -1017,13 +1010,11 @@ button:focus-visible {
 
   .about-grid,
   .featured-grid,
-  .planning-grid,
-  .other-grid {
+  .work-overview {
     padding: 38px 52px 52px;
   }
 
-  .category-tabs,
-  .work-overview {
+  .category-tabs {
     padding-left: 52px;
     padding-right: 52px;
   }
@@ -1044,31 +1035,15 @@ button:focus-visible {
 }
 
 @media (max-width: 1120px) {
-  .hero,
   .works-layout,
-  .other-grid,
-  .brandbook-panel {
+  .featured-grid {
     grid-template-columns: 1fr;
   }
 
-  .hero {
-    min-height: auto;
-  }
-
-  .hero-card-main,
-  .hero-card-side {
-    width: 100%;
-    margin: 0;
-    transform: none;
-  }
-
-  .hero-stats,
   .featured-grid,
   .work-overview,
-  .planning-grid,
   .contact-grid,
-  .about-grid,
-  .detail-grid {
+  .about-grid {
     grid-template-columns: 1fr;
   }
 
@@ -1094,33 +1069,18 @@ button:focus-visible {
     gap: 12px;
   }
 
-  .hero,
   .section-heading,
   .about-grid,
+  .work-overview,
   .category-tabs,
   .works-layout,
-  .planning-grid,
-  .other-grid,
   .site-footer {
     padding-left: 18px;
     padding-right: 18px;
   }
 
-  .hero {
-    padding-top: 24px;
-    padding-bottom: 24px;
-  }
-
   .section-heading {
     padding-top: 24px;
-  }
-
-  .detail-assets {
-    grid-template-columns: 1fr;
-  }
-
-  .hero h1 {
-    font-size: 3rem;
   }
 
   .section-heading h2,
