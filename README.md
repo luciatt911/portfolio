@@ -1,6 +1,6 @@
 # Lucia Portfolio
 
-一个基于 `Red and White Creative Portfolio Presentation-2.pptx` 重组而成的免费静态作品集网站。
+一个可直接部署到 `GitHub Pages` 的免费静态作品集网站。
 
 ## 本地预览
 
@@ -8,28 +8,47 @@
 python3 -m http.server 8000
 ```
 
-然后打开 `http://localhost:8000`。
+打开 `http://localhost:8000` 即可预览。
 
-## 免费发布
+## 发布到 GitHub Pages
 
-### GitHub Pages
+1. 在 GitHub 新建一个公开仓库。
+2. 把当前项目推送到该仓库。
+3. 打开仓库 `Settings -> Pages`。
+4. 在 `Build and deployment` 中选择：
+   - `Source`: `Deploy from a branch`
+   - `Branch`: 发布分支，例如 `main`
+   - `Folder`: `/ (root)`
+5. 保存后等待几分钟，站点会发布到：
+   - `https://<github-username>.github.io/<repo-name>/`
 
-1. 新建一个 GitHub 仓库并上传当前目录全部文件。
-2. 在仓库设置里打开 `Pages`。
-3. 选择从当前分支部署，根目录 `/` 作为发布目录。
-4. 等待几分钟后即可获得免费的 `github.io` 地址。
+## 后续如何修改
 
-### Cloudflare Pages
+### 改内容
 
-1. 把当前目录推送到 GitHub。
-2. 在 Cloudflare Pages 新建项目并连接仓库。
-3. 由于这是纯静态站点，构建命令留空，输出目录填写 `/`。
-4. 部署完成后即可获得免费的 `pages.dev` 地址。
+- 在 `data.js` 中修改案例文案、顺序、分类和图片路径。
+- 新图片放进 `assets/` 或 `retainer/` 后，再把相对路径写进 `data.js`。
 
-## 文件说明
+### 改页面结构
 
-- `index.html`：页面结构。
-- `styles.css`：视觉样式与响应式布局。
-- `data.js`：从 PPT 整理出来的内容数据。
-- `script.js`：分类切换和案例渲染逻辑。
-- `assets/ppt-media/`：从原始 PPT 提取的图片资源。
+- `index.html`：改模块结构和文案骨架。
+- `styles.css`：改视觉样式和响应式布局。
+- `script.js`：改前端交互和案例渲染逻辑。
+
+### 更新线上站点
+
+每次修改后执行：
+
+```bash
+git add .
+git commit -m "Update portfolio site"
+git push origin <publish-branch>
+```
+
+推送完成后，GitHub Pages 会自动更新。
+
+## 仓库说明
+
+- 当前项目是纯静态站点，不需要后端和数据库。
+- `.nojekyll` 已保留，适合直接部署到 Pages。
+- `pptx`、`pdf`、临时文件不应作为公开站点依赖，默认不纳入发布仓库。
