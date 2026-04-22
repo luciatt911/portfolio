@@ -183,114 +183,104 @@ const portfolioData = {
       assets: ["./assets/ppt-media/image33.png", "./assets/ppt-media/image34.png", "./assets/ppt-media/image35.png"]
     },
     {
-      id: "dicos-video",
+      id: "dicos-pineapple-video",
       category: "video",
       brand: "德克士",
-      title: "火山菠萝堡系列TVC / 榴莲双响炮脆皮鸡腿堡TVC",
-      headline: "Video Script & Copy",
-      copy: [
-        "双声部阿卡贝拉重复魔性旋律",
-        "菠萝头魔性造型+重复动作魔性舞蹈",
-        "让菠萝汉堡强势入侵消费者大脑",
-        "POV视角",
-        "当德克士榴莲堡消失",
-        "开始到处闻着味道寻找",
-        "带着榴莲堡藏起来的登录少年"
-      ],
+      title: "火山菠萝堡系列TVC",
+      headline: "",
+      copy: ["双声部阿卡贝拉重复魔性旋律", "菠萝头魔性造型+重复动作魔性舞蹈", "让菠萝汉堡强势入侵消费者大脑"],
       notes: [],
-      assets: ["./assets/ppt-media/image36.png", "./assets/ppt-media/image38.png", "./assets/ppt-media/image39.png", "./assets/ppt-media/image40.png", "./assets/ppt-media/image41.png"]
+      assets: ["./assets/video-media/image2.png"]
     },
     {
-      id: "ikea-goodnight-video",
+      id: "dicos-durian-video",
       category: "video",
-      brand: "IKEA",
-      title: "Goodnight Club Video Series",
-      headline: "Concept Video / Teaser Video",
-      copy: [
-        "去宜家将好梦带回家",
-        "宜家商场变身「晚安俱乐部」",
-        "在松弛氛围里，带来不一样的助眠体验",
-        "在迷幻的画面中",
-        "突出宜家睡眠产品带来的舒适睡眠",
-        "这可能是全球最大的睡衣派对",
-        "如此舒适的睡眠体验",
-        "竟然就在宜家商场",
-        "通过镜头的推拉",
-        "用不同景别展现商场中的睡眠体验",
-        "呈现喧闹环境与安稳睡眠的对比"
-      ],
+      brand: "德克士",
+      title: "榴莲双响炮脆皮鸡腿堡TVC",
+      headline: "",
+      copy: ["POV视角", "当德克士榴莲堡消失", "开始到处闻着味道寻找", "带着榴莲堡藏起来的登录少年"],
       notes: [],
-      assets: ["./assets/ppt-media/image42.png", "./assets/ppt-media/image43.png", "./assets/ppt-media/image44.png", "./assets/ppt-media/image45.png", "./assets/ppt-media/image46.png", "./assets/ppt-media/image47.png", "./assets/ppt-media/image48.png", "./assets/ppt-media/image49.png"]
+      assets: ["./assets/video-media/image3.png"]
     },
     {
-      id: "ikea-nlp-video",
+      id: "ikea-goodnight-concept",
       category: "video",
       brand: "IKEA",
-      title: "L4 / L1 New Lower Price Title Video",
-      headline: "RAP Ver. / DANCE Ver.",
-      copy: [
-        "用一首rap告诉更多人",
-        "为什么会过日子的人都来宜家",
-        "在流畅转场的商场场景中",
-        "突出展示产品细节与NLP价格标识",
-        "在更低的价格",
-        "和更好的生活中起舞",
-        "以NLP价格标识为线索",
-        "跟随Dancer的动作切换场景",
-        "展示宜家NLP产品细节"
-      ],
+      title: "IKEA Goodnight Club Concept Video",
+      headline: "",
+      copy: ["去宜家将好梦带回家", "宜家商场变身「晚安俱乐部」", "在松弛氛围里，带来不一样的助眠体验", "在迷幻的画面中", "突出宜家睡眠产品带来的舒适睡眠"],
       notes: [],
-      assets: ["./assets/ppt-media/image50.png", "./assets/ppt-media/image51.png", "./assets/ppt-media/image52.png", "./assets/ppt-media/image53.png", "./assets/ppt-media/image54.png", "./assets/ppt-media/image55.png", "./assets/ppt-media/image56.png", "./assets/ppt-media/image57.png", "./assets/ppt-media/image58.png", "./assets/ppt-media/image59.png"]
+      assets: ["./assets/video-media/image4.png", "./assets/video-media/image5.png"]
+    },
+    {
+      id: "ikea-l4-rap-video",
+      category: "video",
+      brand: "IKEA",
+      title: "IKEA L4 New Lower Price Title Video RAP Ver.",
+      headline: "",
+      copy: ["用一首rap告诉更多人", "为什么会过日子的人都来宜家", "在流畅转场的商场场景中", "突出展示产品细节与NLP价格标识"],
+      notes: [],
+      assets: ["./assets/video-media/image6.png"]
+    },
+    {
+      id: "ikea-l1-dance-video",
+      category: "video",
+      brand: "IKEA",
+      title: "IKEA L1 New Lower Price Title Video DANCE Ver.",
+      headline: "",
+      copy: ["在更低的价格", "和更好的生活中起舞", "以NLP价格标识为线索", "跟随Dancer的动作切换场景", "展示宜家NLP产品细节"],
+      notes: [],
+      assets: ["./assets/video-media/image7.png"]
     },
     {
       id: "ikea-sale-video",
       category: "video",
       brand: "IKEA",
-      title: "年中大促视频",
-      headline: "降，降，降",
+      title: "IKEA 年中大促",
+      headline: "",
       copy: ["在不断重复的魔性台词", "“降，降，降”中", "传递年中大促价格直降的信息"],
       notes: [],
-      assets: ["./assets/ppt-media/image60.png", "./assets/ppt-media/image61.png", "./assets/ppt-media/image62.png", "./assets/ppt-media/image63.png", "./assets/ppt-media/image64.png", "./assets/ppt-media/image65.png"]
+      assets: ["./assets/video-media/image8.png"]
     },
     {
       id: "ikea-tla",
       category: "video",
       brand: "IKEA",
-      title: "TLA 产品视频",
+      title: "IKEA TLA 产品视频",
       headline: "",
       copy: ["挖掘不同产品的RTB", "设计不同的趣味产品与情节", "展示产品外观与特点"],
       notes: [],
-      assets: ["./assets/ppt-media/image66.png", "./assets/ppt-media/image67.png", "./assets/ppt-media/image68.png", "./assets/ppt-media/image69.png", "./assets/ppt-media/image70.png", "./assets/ppt-media/image71.png", "./assets/ppt-media/image72.png", "./assets/ppt-media/image73.png", "./assets/ppt-media/image74.png", "./assets/ppt-media/image75.png", "./assets/ppt-media/image76.png", "./assets/ppt-media/image77.png"]
+      assets: ["./assets/video-media/image9.png", "./assets/video-media/image10.png"]
     },
     {
       id: "ikea-home-story",
       category: "video",
       brand: "IKEA",
-      title: "《他们的家》",
+      title: "宜家自制家居栏目《他们的家》",
       headline: "",
       copy: ["以纪录片形式", "在真实的家居场景与生活方式中", "展示产品与人与家的故事"],
       notes: [],
-      assets: ["./assets/ppt-media/image78.png", "./assets/ppt-media/image79.png", "./assets/ppt-media/image80.png", "./assets/ppt-media/image81.png", "./assets/ppt-media/image82.png", "./assets/ppt-media/image83.png", "./assets/ppt-media/image84.png", "./assets/ppt-media/image85.png", "./assets/ppt-media/image86.png", "./assets/ppt-media/image87.png", "./assets/ppt-media/image88.png", "./assets/ppt-media/image89.png"]
+      assets: ["./assets/video-media/image11.png"]
     },
     {
       id: "loreal-bts",
       category: "video",
       brand: "L'Oréal Paris",
-      title: "值得之夜艺人 BTS 视频",
+      title: "L'Oréal 值得之夜艺人 BTS 视频",
       headline: "",
       copy: ["结合艺人发言稿", "活动现场环境以及艺人互动", "提供剪辑脚本"],
       notes: [],
-      assets: ["./assets/ppt-media/image90.png", "./assets/ppt-media/image91.png", "./assets/ppt-media/image92.png", "./assets/ppt-media/image93.png", "./assets/ppt-media/image94.png", "./assets/ppt-media/image95.png"]
+      assets: ["./assets/video-media/image12.png"]
     },
     {
       id: "ikea-seasonal",
       category: "video",
       brand: "IKEA",
-      title: "Seasonal Store Visiting Video",
+      title: "IKEA Seasonal Store Visiting Video",
       headline: "",
       copy: ["根据不同节日，销售节点", "构思趣味创意形式", "展现宜家商场环境，引导用户线下体验"],
       notes: [],
-      assets: ["./assets/ppt-media/image96.png", "./assets/ppt-media/image97.png", "./assets/ppt-media/image98.png", "./assets/ppt-media/image99.png", "./assets/ppt-media/image100.png", "./assets/ppt-media/image101.png", "./assets/ppt-media/image102.png"]
+      assets: ["./assets/video-media/image13.png"]
     },
     {
       id: "maxco-upgrade",

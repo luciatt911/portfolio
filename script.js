@@ -193,11 +193,7 @@ function renderProjects() {
   const keepsFullImages = ["retainer", "other"].includes(activeProject.category);
 
   const imageMarkup = activeProject.assets.length
-    ? (
-        activeProject.category === "video" && hasTextContent
-          ? activeProject.assets.slice(0, 1)
-          : activeProject.assets
-      )
+    ? activeProject.assets
         .map(
           (asset, index) => `
             <figure class="detail-asset detail-asset-${(index % 3) + 1}">
