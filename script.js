@@ -190,7 +190,7 @@ function renderProjects() {
     ? (activeProject.category === "video" ? activeProject.assets.slice(0, 1) : activeProject.assets)
         .map(
           (asset, index) => `
-            <figure class="detail-asset">
+            <figure class="detail-asset detail-asset-${(index % 3) + 1}">
               <img src="${asset}" alt="${activeProject.title} 视觉 ${index + 1}" loading="lazy" decoding="async" />
             </figure>
           `
@@ -198,9 +198,7 @@ function renderProjects() {
         .join("")
     : "";
 
-  const detailLines = activeProject.headline
-    ? [...activeProject.copy, activeProject.headline]
-    : activeProject.copy;
+  const detailLines = activeProject.copy;
 
   const copyMarkup = detailLines.length
     ? `
@@ -222,10 +220,15 @@ function renderProjects() {
     <div class="detail-header">
       <p class="eyebrow">${activeProject.brand}</p>
       <h3>${activeProject.title}</h3>
+      ${activeProject.headline ? `<p class="detail-campaign-line">${activeProject.headline}</p>` : ""}
     </div>
-    ${imageMarkup ? `<div class="detail-assets">${imageMarkup}</div>` : ""}
-    ${copyMarkup}
-    ${notesMarkup}
+    <div class="detail-editorial${imageMarkup ? " has-gallery" : ""}">
+      <div class="detail-text-flow">
+        ${copyMarkup}
+        ${notesMarkup}
+      </div>
+      ${imageMarkup ? `<div class="detail-assets">${imageMarkup}</div>` : ""}
+    </div>
   `;
 }
 
