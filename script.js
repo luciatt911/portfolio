@@ -189,6 +189,7 @@ function renderProjects() {
   const hasTextContent =
     (Array.isArray(activeProject.copy) && activeProject.copy.length > 0) ||
     (Array.isArray(activeProject.notes) && activeProject.notes.length > 0);
+  const usesStructuredGallery = ["uniqlo-changsha", "loreal-worth-it"].includes(activeProject.id);
 
   const imageMarkup = activeProject.assets.length
     ? (
@@ -240,7 +241,7 @@ function renderProjects() {
       </div>`
           : ""
       }
-      ${imageMarkup ? `<div class="detail-assets">${imageMarkup}</div>` : ""}
+      ${imageMarkup ? `<div class="detail-assets${usesStructuredGallery ? " is-structured" : ""}">${imageMarkup}</div>` : ""}
     </div>
   `;
 }

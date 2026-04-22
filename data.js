@@ -54,8 +54,8 @@ const portfolioData = {
   ],
   featuredProjectIds: [
     "dicos-pineapple",
-    "ikea-good-life",
     "dicos-video",
+    "ikea-good-life",
     "ikea-xhs"
   ],
   projects: [

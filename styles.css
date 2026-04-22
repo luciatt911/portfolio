@@ -865,6 +865,19 @@ button:focus-visible {
   grid-column: span 2;
 }
 
+.detail-assets.is-structured {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+
+.detail-assets.is-structured .detail-asset:first-child {
+  grid-column: span 2;
+}
+
+.detail-assets.is-structured .detail-asset img {
+  aspect-ratio: 4 / 3;
+  object-fit: contain;
+}
+
 .project-detail p {
   margin: 0;
   color: var(--muted);
@@ -930,7 +943,8 @@ button:focus-visible {
 }
 
 .planning-card img {
-  aspect-ratio: 16 / 10;
+  aspect-ratio: auto;
+  object-fit: contain;
 }
 
 .planning-card-copy,
@@ -1138,6 +1152,10 @@ button:focus-visible {
   }
 
   .detail-editorial.is-image-only .detail-asset-3 {
+    grid-column: auto;
+  }
+
+  .detail-assets.is-structured .detail-asset:first-child {
     grid-column: auto;
   }
 
