@@ -189,7 +189,7 @@ function renderProjects() {
   const hasTextContent =
     (Array.isArray(activeProject.copy) && activeProject.copy.length > 0) ||
     (Array.isArray(activeProject.notes) && activeProject.notes.length > 0);
-  const usesStructuredGallery = ["uniqlo-changsha", "loreal-worth-it"].includes(activeProject.id);
+  const usesStructuredGallery = ["uniqlo-changsha"].includes(activeProject.id);
   const keepsFullImages = ["retainer", "other"].includes(activeProject.category);
 
   const imageMarkup = activeProject.assets.length

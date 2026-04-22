@@ -154,22 +154,6 @@ const portfolioData = {
       assets: ["./assets/ppt-media/image22.png", "./assets/ppt-media/image23.png", "./assets/ppt-media/image24.png", "./assets/ppt-media/image25.png"]
     },
     {
-      id: "loreal-worth-it",
-      category: "campaign",
-      brand: "L'Oréal Paris",
-      title: "Worth It Campaign 2024",
-      headline: "#因为是我所以值得",
-      copy: [
-        "我挥剑，划破长空",
-        "是赢是输，值得",
-        "我跌落，也闻草香",
-        "再跳更高，值得",
-        "值得背后的真相是什么？"
-      ],
-      notes: ["负责线下event的文案执行", "包括内容安排，艺人发言", "以及Social执行文案"],
-      assets: ["./assets/ppt-media/image26.png", "./assets/ppt-media/image27.png", "./assets/ppt-media/image28.png"]
-    },
-    {
       id: "coach-tabby",
       category: "campaign",
       brand: "COACH",
@@ -309,16 +293,6 @@ const portfolioData = {
       assets: ["./assets/ppt-media/image96.png", "./assets/ppt-media/image97.png", "./assets/ppt-media/image98.png", "./assets/ppt-media/image99.png", "./assets/ppt-media/image100.png", "./assets/ppt-media/image101.png", "./assets/ppt-media/image102.png"]
     },
     {
-      id: "louis-vuitton",
-      category: "retainer",
-      brand: "LOUIS VUITTON",
-      title: "Retainer Content",
-      headline: "",
-      copy: [],
-      notes: [],
-      assets: ["./assets/ppt-media/image104.png", "./assets/ppt-media/image105.png", "./assets/ppt-media/image106.png"]
-    },
-    {
       id: "maxco-upgrade",
       category: "retainer",
       brand: "MAX&Co.",
@@ -356,7 +330,25 @@ const portfolioData = {
       headline: "",
       copy: [],
       notes: [],
-      assets: ["./assets/ppt-media/image29.png"]
+      assets: [
+        "./assets/ppt-media/image120.jpeg",
+        "./assets/ppt-media/image121.jpeg",
+        "./assets/ppt-media/image123.jpeg",
+        "./assets/ppt-media/image124.jpeg",
+        "./assets/ppt-media/image126.png",
+        "./assets/ppt-media/image127.png",
+        "./assets/ppt-media/image128.jpeg",
+        "./assets/ppt-media/image130.jpeg",
+        "./assets/ppt-media/image131.jpeg",
+        "./assets/ppt-media/image134.jpeg",
+        "./assets/ppt-media/image135.jpeg",
+        "./assets/ppt-media/image136.jpeg",
+        "./assets/ppt-media/image138.png",
+        "./assets/ppt-media/image139.png",
+        "./assets/ppt-media/image140.png",
+        "./assets/ppt-media/image141.png",
+        "./assets/ppt-media/image143.png"
+      ]
     },
     {
       id: "pitch-wine",
