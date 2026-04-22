@@ -220,6 +220,16 @@ button:focus-visible {
   color: rgba(255, 255, 255, 0.76);
 }
 
+.eyebrow-note {
+  display: inline-block;
+  margin-left: 12px;
+  font-size: 0.62rem;
+  font-weight: 500;
+  letter-spacing: 0.08em;
+  text-transform: none;
+  color: rgba(255, 255, 255, 0.56);
+}
+
 .section-heading .eyebrow,
 .project-detail .eyebrow,
 .planning-card .mini-label,
@@ -810,6 +820,10 @@ button:focus-visible {
   align-items: start;
 }
 
+.detail-editorial.has-gallery.is-video {
+  grid-template-columns: minmax(0, 0.66fr) minmax(460px, 1.14fr);
+}
+
 .detail-editorial.is-image-only {
   display: block;
 }
@@ -864,6 +878,25 @@ button:focus-visible {
 .detail-editorial.is-image-only.is-no-crop .detail-asset img {
   aspect-ratio: auto;
   object-fit: contain;
+}
+
+.detail-editorial.is-video .detail-assets {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 16px;
+}
+
+.detail-editorial.is-video .detail-asset-1 {
+  grid-column: span 2;
+}
+
+.detail-editorial.is-video .detail-asset img {
+  aspect-ratio: auto;
+  min-height: 360px;
+  object-fit: cover;
+}
+
+.detail-editorial.is-video .detail-asset-1 img {
+  min-height: 460px;
 }
 
 .detail-editorial.is-image-only .detail-asset-3 {
@@ -1091,6 +1124,10 @@ button:focus-visible {
   .detail-editorial.has-gallery {
     grid-template-columns: minmax(0, 0.72fr) minmax(420px, 1.08fr);
   }
+
+  .detail-editorial.has-gallery.is-video {
+    grid-template-columns: minmax(0, 0.62fr) minmax(520px, 1.2fr);
+  }
 }
 
 @media (max-width: 1120px) {
@@ -1110,6 +1147,10 @@ button:focus-visible {
   .about-card-wide {
     grid-column: auto;
   }
+
+  .detail-editorial.has-gallery.is-video {
+    grid-template-columns: 1fr;
+  }
 }
 
 @media (max-width: 760px) {
@@ -1127,6 +1168,11 @@ button:focus-visible {
 
   .site-nav {
     gap: 12px;
+  }
+
+  .eyebrow-note {
+    display: block;
+    margin: 8px 0 0;
   }
 
   .hero {
@@ -1158,6 +1204,18 @@ button:focus-visible {
 
   .detail-editorial.is-image-only .detail-asset-3 {
     grid-column: auto;
+  }
+
+  .detail-editorial.is-video .detail-asset-1 {
+    grid-column: auto;
+  }
+
+  .detail-editorial.is-video .detail-asset img {
+    min-height: 240px;
+  }
+
+  .detail-editorial.is-video .detail-asset-1 img {
+    min-height: 300px;
   }
 
   .detail-assets.is-structured .detail-asset:first-child {

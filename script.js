@@ -87,10 +87,14 @@ function renderFeatured() {
   const projects = portfolioData.featuredProjectIds.map(getProjectById).filter(Boolean);
   featuredGrid.innerHTML = projects
     .map(
-      (project, index) => `
+      (project, index) => {
+        const featuredAsset =
+          project.id === "ikea-good-life" ? "./assets/custom/featured-ikea-good-life.png" : project.assets[0];
+
+        return `
         <article class="featured-card">
           <button class="featured-media" type="button" data-featured-project="${project.id}">
-            <img src="${project.assets[0]}" alt="${project.title} 精选视觉" loading="lazy" decoding="async" />
+            <img src="${featuredAsset}" alt="${project.title} 精选视觉" loading="lazy" decoding="async" />
             <span>${String(index + 1).padStart(2, "0")}</span>
           </button>
           <div class="featured-copy">
@@ -99,7 +103,8 @@ function renderFeatured() {
             ${project.headline ? `<p>${project.headline}</p>` : ""}
           </div>
         </article>
-      `
+      `;
+      }
     )
     .join("");
 
@@ -191,6 +196,7 @@ function renderProjects() {
     (Array.isArray(activeProject.notes) && activeProject.notes.length > 0);
   const usesStructuredGallery = ["uniqlo-changsha"].includes(activeProject.id);
   const keepsFullImages = ["retainer", "other"].includes(activeProject.category);
+  const usesVideoGallery = activeProject.category === "video";
 
   const imageMarkup = activeProject.assets.length
     ? activeProject.assets
@@ -228,7 +234,7 @@ function renderProjects() {
       <h3>${activeProject.title}</h3>
       ${activeProject.headline ? `<p class="detail-campaign-line">${activeProject.headline}</p>` : ""}
     </div>
-    <div class="detail-editorial${imageMarkup ? " has-gallery" : ""}${!hasTextContent ? " is-image-only" : ""}${keepsFullImages ? " is-no-crop" : ""}">
+    <div class="detail-editorial${imageMarkup ? " has-gallery" : ""}${!hasTextContent ? " is-image-only" : ""}${keepsFullImages ? " is-no-crop" : ""}${usesVideoGallery ? " is-video" : ""}">
       ${
         hasTextContent
           ? `
