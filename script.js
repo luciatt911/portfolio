@@ -186,8 +186,16 @@ function renderProjects() {
 
   state.activeProjectId = activeProject.id;
 
+  const hasTextContent =
+    (Array.isArray(activeProject.copy) && activeProject.copy.length > 0) ||
+    (Array.isArray(activeProject.notes) && activeProject.notes.length > 0);
+
   const imageMarkup = activeProject.assets.length
-    ? (activeProject.category === "video" ? activeProject.assets.slice(0, 1) : activeProject.assets)
+    ? (
+        activeProject.category === "video" && hasTextContent
+          ? activeProject.assets.slice(0, 1)
+          : activeProject.assets
+      )
         .map(
           (asset, index) => `
             <figure class="detail-asset detail-asset-${(index % 3) + 1}">
@@ -222,11 +230,16 @@ function renderProjects() {
       <h3>${activeProject.title}</h3>
       ${activeProject.headline ? `<p class="detail-campaign-line">${activeProject.headline}</p>` : ""}
     </div>
-    <div class="detail-editorial${imageMarkup ? " has-gallery" : ""}">
+    <div class="detail-editorial${imageMarkup ? " has-gallery" : ""}${!hasTextContent ? " is-image-only" : ""}">
+      ${
+        hasTextContent
+          ? `
       <div class="detail-text-flow">
         ${copyMarkup}
         ${notesMarkup}
-      </div>
+      </div>`
+          : ""
+      }
       ${imageMarkup ? `<div class="detail-assets">${imageMarkup}</div>` : ""}
     </div>
   `;
