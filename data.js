@@ -3,10 +3,10 @@ const portfolioData = {
     name: "童荟颖 Lucia",
     role: "Copywriter / Creative",
     summary:
-      "5年创意经验，服务时尚、美妆、家居、餐饮客户。覆盖 Campaign、社交媒体内容规划、视频脚本与品牌策划。",
+      "5年 content marketing、social content 与 campaign execution 经验，服务消费品、生活方式及品牌传播项目。",
     bio:
-      "熟悉 Campaign 创意、平台内容产出与视频脚本撰写。具备中英双语背景，持续关注创意趋势与 AI 工具在内容创作中的应用。",
-    meta: ["经验：5年", "语言：中 / 英", "方向：Campaign / Content / Video"],
+      "擅长将用户洞察转化为 campaign idea、social storytelling 与平台适配内容，并协同客户、创意、设计及制作团队推进落地。熟悉中国社媒内容语境，具备中英文沟通能力；能结合反馈与内容表现持续优化方向，AI tools 作为提效辅助。",
+    meta: ["经验：5年", "语言：中 / 英", "方向：Content Marketing / Campaign / Social"],
     education: [
       {
         school: "中国农业大学",
@@ -21,16 +21,10 @@ const portfolioData = {
     ],
     experience: [
       {
-        company: "上海潮昇餐饮管理有限公司",
-        role: "市场部文案",
-        period: "2021.4 - 2022.2",
-        details: "全程参与 SPINN Bistro & Club 品牌策划，独立负责 social 平台文案与运营。"
-      },
-      {
-        company: "上海艾硕广告有限公司",
-        role: "Copywriter",
-        period: "2022.9 - 2023.8",
-        details: "负责客户平台内容创意与产出，参与 Campaign 前期创意构思、阐述及执行。"
+        company: "电通中国",
+        role: "Copy Director",
+        period: "2025.5 - 2025.12",
+        details: "服务德克士、优衣库，负责新品 Campaign 创意策划与内容执行。"
       },
       {
         company: "上海栗壳广告有限公司",
@@ -39,10 +33,16 @@ const portfolioData = {
         details: "服务 IKEA、巴黎欧莱雅，负责 Campaign 创意、社媒内容 planning 与执行。"
       },
       {
-        company: "电通中国",
-        role: "Copy Director",
-        period: "2025.5 - 2025.12",
-        details: "服务德克士、优衣库，负责新品 Campaign 创意策划与内容执行。"
+        company: "上海艾硕广告有限公司",
+        role: "Copywriter",
+        period: "2022.9 - 2023.8",
+        details: "负责客户平台内容创意与产出，参与 Campaign 前期创意构思、阐述及执行。"
+      },
+      {
+        company: "上海潮昇餐饮管理有限公司",
+        role: "市场部文案",
+        period: "2021.4 - 2022.2",
+        details: "全程参与 SPINN Bistro & Club 品牌策划，独立负责 social 平台文案与运营。"
       }
     ]
   },

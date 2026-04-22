@@ -184,11 +184,9 @@ button:focus-visible {
 
 .hero {
   position: relative;
-  display: grid;
-  grid-template-columns: minmax(0, 1.02fr) minmax(360px, 0.98fr);
-  gap: 24px;
-  min-height: 88vh;
-  padding: 42px;
+  display: block;
+  min-height: 60vh;
+  padding: 56px 42px;
   background:
     linear-gradient(135deg, rgba(189, 31, 23, 0.95), rgba(34, 20, 19, 0.92)),
     linear-gradient(180deg, rgba(255, 255, 255, 0.06), transparent 60%);
@@ -212,7 +210,7 @@ button:focus-visible {
   display: flex;
   flex-direction: column;
   justify-content: center;
-  max-width: 620px;
+  max-width: 760px;
 }
 
 .eyebrow,
@@ -329,39 +327,6 @@ button:focus-visible {
 .button-secondary {
   border: 1px solid rgba(255, 255, 255, 0.28);
   color: #fff;
-}
-
-.hero-visual {
-  position: relative;
-  display: grid;
-  align-content: center;
-  gap: 18px;
-  padding: 12px 0;
-}
-
-.hero-card {
-  overflow: hidden;
-  border-radius: 26px;
-  border: 1px solid rgba(255, 255, 255, 0.16);
-  box-shadow: 0 18px 60px rgba(0, 0, 0, 0.22);
-}
-
-.hero-card-main {
-  width: min(100%, 520px);
-  justify-self: end;
-  transform: rotate(-4deg);
-}
-
-.hero-card-side {
-  width: min(76%, 430px);
-  margin-left: 12px;
-  transform: rotate(3deg) translateY(-42px);
-}
-
-.hero-card img {
-  width: 100%;
-  height: 100%;
-  object-fit: cover;
 }
 
 .hero-stats {
@@ -825,8 +790,9 @@ button:focus-visible {
 }
 
 .detail-assets {
-  display: grid;
-  grid-template-columns: 1fr;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-start;
   gap: 16px;
   margin: 24px 0 26px;
 }
@@ -836,7 +802,13 @@ button:focus-visible {
   overflow: hidden;
   margin: 0;
   border-radius: 20px;
-  background: #111;
+  background: rgba(18, 18, 18, 0.04);
+  border: 1px solid rgba(18, 18, 18, 0.08);
+}
+
+.detail-asset {
+  width: min(240px, calc(50% - 8px));
+  padding: 10px;
 }
 
 .detail-asset img,
@@ -845,6 +817,10 @@ button:focus-visible {
   width: 100%;
   height: auto;
   object-fit: contain;
+}
+
+.detail-asset img {
+  aspect-ratio: 4 / 5;
 }
 
 .project-detail p {
@@ -980,9 +956,7 @@ button:focus-visible {
   }
 
   .hero {
-    grid-template-columns: minmax(0, 1.12fr) minmax(520px, 0.88fr);
-    gap: clamp(36px, 5vw, 86px);
-    min-height: calc(100vh - 120px);
+    min-height: 66vh;
     padding: clamp(56px, 6vw, 92px);
   }
 
@@ -993,14 +967,6 @@ button:focus-visible {
   .hero-summary {
     max-width: 64ch;
     font-size: 1.18rem;
-  }
-
-  .hero-card-main {
-    width: min(100%, 680px);
-  }
-
-  .hero-card-side {
-    width: min(82%, 560px);
   }
 
   .section-heading {
@@ -1031,6 +997,10 @@ button:focus-visible {
 
   .detail-assets {
     gap: 18px;
+  }
+
+  .detail-asset {
+    width: min(280px, calc(33.333% - 12px));
   }
 }
 
@@ -1069,6 +1039,11 @@ button:focus-visible {
     gap: 12px;
   }
 
+  .hero {
+    min-height: auto;
+    padding: 28px 18px;
+  }
+
   .section-heading,
   .about-grid,
   .work-overview,
@@ -1081,6 +1056,14 @@ button:focus-visible {
 
   .section-heading {
     padding-top: 24px;
+  }
+
+  .detail-assets {
+    gap: 12px;
+  }
+
+  .detail-asset {
+    width: calc(50% - 6px);
   }
 
   .section-heading h2,
