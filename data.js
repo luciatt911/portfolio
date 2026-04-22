@@ -331,23 +331,9 @@ const portfolioData = {
       copy: [],
       notes: [],
       assets: [
-        "./assets/ppt-media/image120.jpeg",
-        "./assets/ppt-media/image121.jpeg",
-        "./assets/ppt-media/image123.jpeg",
-        "./assets/ppt-media/image124.jpeg",
-        "./assets/ppt-media/image126.png",
-        "./assets/ppt-media/image127.png",
-        "./assets/ppt-media/image128.jpeg",
-        "./assets/ppt-media/image130.jpeg",
-        "./assets/ppt-media/image131.jpeg",
-        "./assets/ppt-media/image134.jpeg",
-        "./assets/ppt-media/image135.jpeg",
-        "./assets/ppt-media/image136.jpeg",
-        "./assets/ppt-media/image138.png",
-        "./assets/ppt-media/image139.png",
-        "./assets/ppt-media/image140.png",
-        "./assets/ppt-media/image141.png",
-        "./assets/ppt-media/image143.png"
+        "./retainer/图片1.png",
+        "./retainer/图片2.png",
+        "./retainer/图片3.png"
       ]
     },
     {
