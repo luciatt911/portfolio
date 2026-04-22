@@ -861,6 +861,11 @@ button:focus-visible {
   object-fit: cover;
 }
 
+.detail-editorial.is-image-only.is-no-crop .detail-asset img {
+  aspect-ratio: auto;
+  object-fit: contain;
+}
+
 .detail-editorial.is-image-only .detail-asset-3 {
   grid-column: span 2;
 }

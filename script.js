@@ -190,6 +190,7 @@ function renderProjects() {
     (Array.isArray(activeProject.copy) && activeProject.copy.length > 0) ||
     (Array.isArray(activeProject.notes) && activeProject.notes.length > 0);
   const usesStructuredGallery = ["uniqlo-changsha", "loreal-worth-it"].includes(activeProject.id);
+  const keepsFullImages = ["retainer", "other"].includes(activeProject.category);
 
   const imageMarkup = activeProject.assets.length
     ? (
@@ -231,7 +232,7 @@ function renderProjects() {
       <h3>${activeProject.title}</h3>
       ${activeProject.headline ? `<p class="detail-campaign-line">${activeProject.headline}</p>` : ""}
     </div>
-    <div class="detail-editorial${imageMarkup ? " has-gallery" : ""}${!hasTextContent ? " is-image-only" : ""}">
+    <div class="detail-editorial${imageMarkup ? " has-gallery" : ""}${!hasTextContent ? " is-image-only" : ""}${keepsFullImages ? " is-no-crop" : ""}">
       ${
         hasTextContent
           ? `
