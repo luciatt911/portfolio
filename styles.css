@@ -818,20 +818,17 @@ button:focus-visible {
 .detail-assets {
   display: grid;
   grid-template-columns: repeat(2, minmax(0, 1fr));
-  gap: 14px;
+  gap: 18px 16px;
+  align-items: start;
 }
 
 .detail-asset,
 .brandbook-panel img {
-  overflow: hidden;
   margin: 0;
-  border-radius: 20px;
-  background: rgba(18, 18, 18, 0.04);
-  border: 1px solid rgba(18, 18, 18, 0.08);
 }
 
 .detail-asset {
-  padding: 10px;
+  overflow: visible;
 }
 
 .detail-asset img,
@@ -844,18 +841,6 @@ button:focus-visible {
 
 .detail-asset img {
   aspect-ratio: 4 / 5;
-}
-
-.detail-asset-1 {
-  transform: translateY(12px);
-}
-
-.detail-asset-2 {
-  transform: translateY(-8px);
-}
-
-.detail-asset-3 {
-  grid-column: span 2;
 }
 
 .project-detail p {
@@ -1124,15 +1109,6 @@ button:focus-visible {
 
   .detail-copy p {
     max-width: none;
-  }
-
-  .detail-asset-1,
-  .detail-asset-2 {
-    transform: none;
-  }
-
-  .detail-asset-3 {
-    grid-column: auto;
   }
 
   .section-heading h2,
